@@ -9,6 +9,7 @@ bodyEl.addEventListener("mousemove", (event)=>{
     const size = Math.random() * 100;
     spanEl.style.width = size + "px";
     spanEl.style.height = size + "px";
+    
     bodyEl.appendChild(spanEl);
     setTimeout(() => {
         spanEl.remove();
